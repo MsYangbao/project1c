@@ -18,7 +18,7 @@ public class MaxArrayDeque61BTest {
         MaxArrayDeque61B<String> mad = new MaxArrayDeque61B<>(new StringLengthComparator());
         mad.addFirst("");
         mad.addFirst("2");
-        mad.addFirst("fury road");
+        mad.addLast("fury road");
         assertThat(mad.max()).isEqualTo("fury road");
     }
 }

@@ -20,9 +20,10 @@ public class ArrayDeque61B<T> implements Deque61B<T> {
         size = size + 1;
         if (size > items.length) {
             T[] newItems = (T[]) new Object[2*(size - 1)];
-            System.arraycopy(items, 0, newItems,1, size - 1);
+            System.arraycopy(items, 0, newItems,0, size - 1);
             items = newItems;
         }
+        System.arraycopy(items, 0, items, 1, size - 1);
         items[0] = x;
     }
 
